@@ -51,10 +51,6 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     pip install -r requirements.txt
     ```
 
-The data used in this notebook is saved in a `.zip` file. To unzip it, copy the block below into your terminal:
-
-```Bash
-unzip data.zip
-```
+The data used in this notebook is saved in a data folder. 
 
 

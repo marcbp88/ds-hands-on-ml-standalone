@@ -128,13 +128,11 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-# data
-data/
-
-
 # Mac Stuff
 .DS_Store
 __MACOSX/
 
 # vscode Stuff
 .vscode
+.python-version
+data.zip
